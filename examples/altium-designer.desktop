@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Altium Designer 26
+GenericName=PCB Design
+Comment=Altium Designer 26.12.2 en Bottles (Wine 11.22)
+Exec=/home/alinus/AltiumExperiment/launch-altium.sh
+Icon=/home/alinus/.local/share/icons/altium-designer.png
+Terminal=false
+Categories=Development;Engineering;
+Keywords=PCB;EDA;Altium;Diseño;
+StartupNotify=true

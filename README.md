@@ -133,7 +133,7 @@ En el equipo de prueba quedó instalado como `~/.local/share/applications/altium
 - Los logs muestran avisos no fatales: `wrong ELF class` de los `LD_PRELOAD` de 64 bits en procesos de 32 bits del instalador, ruido de `fd-guard`, `NtQueryInformationToken` y `winemenubuilder.exe`. No impiden el funcionamiento.
 - El error `WineD3D`-related de D3D9 “Hide actual GPU / AMD Radeon RX 6700 XT” viene del propio Wine/DXVK para compatibilidad; el dispositivo Vulkan real detectado es la Iris Xe.
 - Antes de volver a ejecutar `scripts/install.sh`, hay que cerrar Altium y esperar a que termine `wineserver`.
-- Altium es software propietario: usa solo instaladores oficiales y una licencia válida.
+
 
 ## Estado
 

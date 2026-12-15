@@ -4,9 +4,9 @@ Documentación del experimento que logró **ejecutar Altium Designer 26.12.2 en 
 
 ## Resultado
 
-✅ **Altium Designer 26.12.2 arranca y abre su interfaz** (License Management) dentro de Bottles, con renderizado por DXVK 3.1.1 sobre Vulkan/Mesa en una Intel Iris Xe.
+ **Altium Designer 26.12.2 arranca y abre su interfaz** (License Management) dentro de Bottles, con renderizado por DXVK 3.1.1 sobre Vulkan/Mesa en una Intel Iris Xe.
 
-⚠️ Para usar el diseñador completo hace falta seleccionar una licencia en la pestaña *License Management → Add License*. La cuenta de Altium 365 se autentica correctamente.
+ Para usar el diseñador completo hace falta seleccionar una licencia en la pestaña *License Management → Add License*. La cuenta de Altium 365 se autentica correctamente.
 
 ## Entorno donde se probó
 

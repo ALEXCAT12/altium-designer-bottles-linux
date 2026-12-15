@@ -138,3 +138,8 @@ En el equipo de prueba quedó instalado como `~/.local/share/applications/altium
 ## Estado
 
 Instalado, arrancado y con acceso directo funcionando. Pendiente únicamente de que el usuario elija su licencia dentro de Altium.
+
+
+## Licencia
+
+Doble licencia: **GNU GPL v3.0 only** para scripts/escritorio y **GNU AGPL v3.0 only** para codigo Android. Consulta `LICENSE`, `LICENSE-GPL-3.0.txt` y `LICENSE-AGPL-3.0.txt`.

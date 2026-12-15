@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-only
 #!/usr/bin/env bash
 # Lanza Altium Designer 26 en la botella "Altium" de Bottles con la
 # configuración verificada. Copiar a ~/AltiumExperiment/launch-altium.sh

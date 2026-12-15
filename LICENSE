@@ -1,0 +1,6 @@
+Este proyecto usa doble licencia por componente, igual que oPenLink:
+
+- Codigo de escritorio / scripts: GNU General Public License v3.0 only (LICENSE-GPL-3.0.txt).
+- Codigo Android (cuando aplica): GNU Affero General Public License v3.0 only (LICENSE-AGPL-3.0.txt).
+
+Cada archivo fuente lleva su cabecera SPDX-License-Identifier correspondiente.
